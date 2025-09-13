@@ -1,0 +1,47 @@
+//bannar area start
+.banner-area {
+    background-color: rgba(150, 174, 0, 0.0901960784);
+    padding-top: 90px;
+    .swiper-wrapper {
+        cursor: default;
+    }
+    .swiper-pagination {
+        margin-bottom: 25px;
+        .swiper-pagination-bullet {
+            width: 10px;
+            height: 10px;
+            background: transparent;
+            border: 1px solid #2d2a6e;
+            transition: 0.4s;
+            &.swiper-pagination-bullet-active {
+                background-color: $primary_color;
+                transform: scale(1.5);
+                border-color: transparent;
+            }
+        }
+    }
+    .single-banner-slider {
+        padding-bottom: 120px;
+    }
+    .slider-text {
+        span{
+          display: block;
+          color: $primary_color;
+          text-transform: capitalize;
+        }
+        h1 {
+            text-transform: capitalize;
+            margin-top: 28px;
+            font-size: 65px;
+            margin-bottom: 35px;
+            line-height: 1;
+            font-weight: 700;
+        }
+        p {
+            margin-bottom: 55px;
+        }
+    }
+    .banner-img {
+         padding-left: 70px;
+       }
+}

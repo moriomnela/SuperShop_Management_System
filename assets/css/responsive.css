@@ -1,0 +1,173 @@
+/* Normal desktop :1200px. */
+@media (min-width: 1200px) and (max-width: 1500px) {
+  .access-img-2 img {
+    margin-right: 0;
+    margin-left: 25px;
+  }   
+  .slider-2-padding {
+    padding: 0px 50px;
+}
+
+}
+
+
+/* Normal desktop(LG) :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+    .main-menu ul li {
+        margin: 0px 17px;
+    }
+    .slider-img {
+        padding-left: 0px;
+    }
+    .how-work {
+        padding: 33px 35px;
+        padding-top: 20px;
+    }
+    .access-img img {
+        margin-left: 0px;
+    }
+    .single-features p {
+        padding: 0px;
+    }
+    .access-img.access-img-2 {
+        margin-top: 102px;
+    }
+    .testimonial-img img {
+        margin-left: 47px;
+    }
+    .swiper-wrapper {
+        padding: 0px;
+    }
+    .swiper-wrapper .swiper-pagination{
+        padding-top: 50px;
+    }
+    .newsletter input {
+        width: 72%;
+    }
+    .footer-bg {
+        background-size: cover;
+    }
+    .slider-2-padding {
+        padding: 0px;
+    }
+    .features-parent {
+        padding-top: -2px;
+        margin-top: -70px;
+    }
+    .features-list {
+        margin-top: 0px;
+    }
+    .runfaster-list-right-img {
+        padding-left: 0px;
+    }
+    .runfaster-list-right-img img {
+        max-width: 100%;
+    }
+    .runfaster-content-list h2 {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+    .runfaster-content-list span {
+        margin-bottom: 5px;
+    }
+    .price2-box p {
+        padding: 0px;
+    }
+}
+
+ 
+/* Tablet desktop (MD) :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .slider-img {
+        margin-top: 40px;
+    }
+    .how-work {
+        margin-bottom: 25px;
+    }
+    .access-img img {
+        margin-left: 0;
+        max-width: 100%;
+    }
+    .testimonial-img img {
+        margin-left: 0;
+    }
+    .newsletter button {
+        padding: 0 53px;
+    }
+    .title-black h2 {
+        margin-left: 55px;
+    }
+    .section-title h2 {
+        margin-bottom: 20px;
+    }
+    .footer-widget h3 {
+        margin-bottom: 11px;
+    }
+    .footer-bg {
+        background-size: cover;
+    }
+    .slider-2-padding {
+        padding: 0; 
+    }
+}
+
+
+ 
+/* small mobile :320px. */
+@media (max-width: 767px) {
+    .slider-text h1 {
+        font-size: 39px;
+    }
+    .slider-img {
+        padding-left: 0px;
+    }
+    .slider-img {
+        margin-top: 40px;
+    }
+    .access-text h2 {
+        font-size: 32px;
+    }
+    .access-text p {
+        font-size: 14px;
+    }
+    .section-title h2 {
+        font-size: 36px;
+    }
+    .how-work-text h3 {
+        font-size: 24px;
+    }
+    .single-features p {
+        font-size: 14px;
+    }
+    .newsletter input {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .newsletter button {
+        float: none;
+
+    }
+    .footer-widget h3 {
+        margin-bottom: 10px;
+    }
+    .how-work {
+        margin-bottom: 25px;
+    }
+    .access-img img {
+        margin-left: 0;
+        max-width: 100%;
+    }
+    .testimonial-img img {
+        margin-left: 0;
+    }
+    .footer-bg {
+        background-size: cover;
+    }
+}
+ 
+/* Large Mobile :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+.container {width:450px}
+ 
+}

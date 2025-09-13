@@ -1,0 +1,83 @@
+.error-message {
+    padding: 12px;
+    background: $white;
+    border-radius: 6px;
+    color: red;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.auth-section {
+    padding: 50px 0;
+
+    .auth-box {
+        background: $border_color;
+        padding: 30px;
+        border-radius: 10px;
+        .me-2{
+            i {
+                font-size: 20px;
+            }
+        }
+        .auth-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .auth-desc {
+            font-size: 14px;
+            color: $heading_color;
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            border-radius: 8px;
+            padding: 12px;
+        }
+        .form-check-input:checked {
+            background-color: $heading_color;
+            border-color: $heading_color;
+}
+        .btn-login {
+            background-color: $primary_color;
+            color: white;
+            font-weight: 600;
+            border-radius: 6px;
+            padding: 12px;
+            width: 100%;
+
+            &:hover {
+                background-color: $heading_color;
+            }
+        }
+
+        .btn-register {
+            background-color: $heading_color;
+            color: white;
+            font-weight: 600;
+            border-radius: 6px;
+            padding: 12px;
+            width: 100%;
+
+            &:hover {
+                background-color: $primary_color;
+            }
+        }
+
+        .form-check-label {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .forgot-link {
+            font-size: 14px;
+            color: $heading_color;
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}

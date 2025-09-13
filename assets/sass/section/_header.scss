@@ -1,0 +1,207 @@
+
+
+// =========================
+// Header Top Area
+// =========================
+.header-area-top {
+  background: $heading_color;
+  padding: 5px 0;
+  color: $white;
+  height: 35px;
+
+  ul li i {
+    color: $white;
+    font-size: 16px;
+    margin-right: 6px;
+  }
+  span {
+    font-size: 16px;
+    font-family: "Poppins", serif;
+    color: $white;
+  }
+  .top_header_logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: flex-end;
+
+    li a {
+      color: $white;
+      font-size: 14px;
+      transition: color 0.3s;
+
+      &:hover {
+        color: $primary_color;
+      }
+    }
+  }
+}
+
+// =========================
+// Header Main
+// =========================
+.header-main {
+    border-bottom: 1px solid rgb(128 128 128 / 30%);
+    padding: 15px;
+
+  .logo {
+    img {
+      max-height: 55px;
+    }
+  }
+  .search-bar {
+    position: relative;
+    width: 100%;
+
+    input {
+      width: 100%;
+      padding: 10px 40px 10px 15px;
+      border: 1px solid $border;
+      border-radius: 50px;
+      font-size: 16px;
+      outline: none;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: $primary_color;
+        box-shadow: 0 0 8px rgba(150, 174, 0, 0.3);
+      }
+    }
+
+    i {
+      position: absolute;
+      right: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: $heading_color;
+      cursor: pointer;
+      transition: color 0.3s;
+
+      &:hover {
+        color: $primary_color;
+      }
+    }
+  }
+
+  .contactinfo {
+    display: flex;
+    align-items:center;
+    margin-left: 37px;
+    gap: 11px;
+    .call-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: rgb(45 42 110 / 11%);
+        line-height: 40px;
+        font-size: 15px;
+        text-align: center;
+        border: 1px solid #00000012;
+        transition: .4s;
+        &:hover {
+          background-color: $primary_color;
+          i{
+            color: $white;
+          }
+        }
+    }
+    .content {
+        width: calc(100% - 51px);
+        a {
+          text-decoration: none;
+          color: $heading_color;
+          font-weight: 500;
+          margin-top: 5px;
+        }
+        span {
+          color: $heading_color;
+        }
+    }
+  }
+
+  .header__icon {
+    .header__info-user,
+    .header__info-wishlist,
+    .header__info-cart {
+      color: $heading_color;
+      font-size: 16px;
+      margin-right: 10px;
+
+      &:hover {
+        color: $primary_color;
+      }
+    }
+  }
+}
+
+// =========================
+// Header Menu
+// =========================
+.header_menu {
+  .main-menu {
+    position: relative;
+
+    ul {
+      margin: 0;
+      padding: 0;
+
+      li {
+        position: relative;
+        list-style: none;
+        display: inline-block;
+        margin: 0 20px;
+
+        &:hover > ul.submenu {
+          opacity: 1;
+          visibility: visible;
+          top: 100%;
+        }
+
+        a {
+          display: block;
+          color: $heading_color;
+          font-weight: 500;
+          font-family: "Poppins", serif;
+          text-transform: uppercase;
+          font-size: 18px;
+          line-height: 24px;
+          transition: color 0.4s;
+
+          &:hover {
+            color: $primary_color;
+          }
+        }
+
+        ul.submenu {
+          position: absolute;
+          width: 250px;
+          top: 110%;
+          left: 0;
+          background: #fff;
+          border-top: 2px solid $primary_color;
+          text-align: left;
+          transition: all 0.3s ease;
+          box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+          padding: 15px 0;
+          margin-top: 25px;
+          opacity: 0;
+          visibility: hidden;
+          z-index: 1;
+
+          li {
+            display: block;
+            margin: 0;
+
+            a {
+              padding: 9px 25px;
+              text-transform: capitalize;
+              font-size: 17px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
